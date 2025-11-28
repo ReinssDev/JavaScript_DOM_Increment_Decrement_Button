@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Increment Decrement Button</title>
+    <style>
+        .container {
+            width: 400px;
+            margin: 250px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 8px 12px rgba(0, 0, 0, 0.5);
+        }
+        h1.header {
+            text-align: center;
+        }
+
+        .inputInteractive {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            font-size: 30px;
+        }
+
+        button {
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        #btnClear {
+            display: block;
+            margin: auto;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="header">Hello button</h1>
+        <div class="inputInteractive">
+            <button class="" id="btnIncrement">+</button>
+            <span id="displayCount">0</span>
+            <button class="" id="btnDecrement">-</button>
+        </div>
+        <button id="btnClear">Clear!</button>
+    </div>
+    <script type="module" src="./script/app.js"></script>
+</body>
+</html>
